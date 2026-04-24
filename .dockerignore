@@ -1,0 +1,12 @@
+bin/
+obj/
+TestResults/
+.git/
+.github/
+.specify/
+.dockerignore
+Dockerfile*
+*.log*
+.env*
+coverage/
+node_modules/

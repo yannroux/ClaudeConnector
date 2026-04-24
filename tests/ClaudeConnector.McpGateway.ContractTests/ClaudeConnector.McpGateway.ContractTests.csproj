@@ -1,0 +1,27 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <IsPackable>false</IsPackable>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="coverlet.collector" />
+    <PackageReference Include="FluentAssertions" />
+    <PackageReference Include="Microsoft.AspNetCore.Mvc.Testing" />
+    <PackageReference Include="Microsoft.NET.Test.Sdk" />
+    <PackageReference Include="System.IdentityModel.Tokens.Jwt" />
+    <PackageReference Include="xunit" />
+    <PackageReference Include="xunit.runner.visualstudio" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Using Include="Xunit" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\..\src\ClaudeConnector.McpGateway.Host\ClaudeConnector.McpGateway.Host.csproj" />
+    <ProjectReference Include="..\..\src\ClaudeConnector.McpGateway.Application\ClaudeConnector.McpGateway.Application.csproj" />
+    <ProjectReference Include="..\..\src\ClaudeConnector.McpGateway.Infrastructure\ClaudeConnector.McpGateway.Infrastructure.csproj" />
+    <ProjectReference Include="..\..\src\ClaudeConnector.McpGateway.Domain\ClaudeConnector.McpGateway.Domain.csproj" />
+  </ItemGroup>
+</Project>

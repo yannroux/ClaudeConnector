@@ -1,0 +1,4 @@
+export MCP_URL="https://localhost:7174/mcp"
+export MCP_TOKEN="$(bash generate-local-debug-token.sh)"
+export CURL_INSECURE=true
+bash remote-mcp-debug.sh
